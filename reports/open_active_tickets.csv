@@ -1,0 +1,38 @@
+Ticket_ID,User_Type,User_Name,Issue_Category,Priority,Status,Assigned_Team,SLA_Due_Date
+INC-1009,Office Staff,Sanjay Patel,Account Update,Medium,In Progress,Business Support,2026-06-02 14:00
+INC-1116,Office Staff,Charlotte Young,Pricing,Medium,Open,Customer Service,2026-06-02 16:40
+INC-1121,Sales Representative,Sarah Wilson,System Error,High,Escalated,Retail IT Support,2026-06-03 08:40
+INC-1055,Sales Representative,James King,System Error,High,In Progress,Vendor,2026-06-03 09:35
+INC-1080,Office Staff,William Hill,Pricing,Low,Escalated,Customer Service,2026-06-04 01:00
+INC-1063,Sales Representative,Grace Hall,Pricing,High,Escalated,Retail IT Support,2026-06-04 22:45
+INC-1064,Customer,Jessica Miller,Product Availability,Medium,Escalated,Retail IT Support,2026-06-05 06:15
+INC-1022,Sales Representative,Jessica Miller,Pricing,Low,Escalated,Vendor,2026-06-05 11:30
+INC-1070,Office Staff,Charlotte Young,System Error,Medium,Open,Retail IT Support,2026-06-06 04:35
+INC-1043,Customer,Arjun Reddy,Pricing,High,Escalated,IT Support,2026-06-06 07:45
+INC-1106,Customer,Ethan Clark,Order Issue,Medium,In Progress,Business Support,2026-06-06 10:35
+INC-1098,Customer,Mia Walker,Order Issue,Low,In Progress,Customer Service,2026-06-06 11:35
+INC-1005,Office Staff,Lucas Moore,Pricing,Low,Escalated,Vendor,2026-06-06 19:40
+INC-1001,Office Staff,Emma Davis,System Error,Critical,In Progress,IT Support,2026-06-07 08:35
+INC-1021,Sales Representative,Sanjay Patel,Order Issue,Medium,In Progress,Business Support,2026-06-07 10:40
+INC-1010,Office Staff,Jessica Miller,Pricing,Medium,In Progress,IT Support,2026-06-07 22:50
+SR-1058,Office Staff,Benjamin Carter,Access,Critical,Open,IT Support,2026-06-08 09:50
+INC-1091,Office Staff,Charlotte Young,Order Issue,Medium,Open,Customer Service,2026-06-08 22:40
+SR-1051,Sales Representative,Aisha Khan,Request,Low,In Progress,Customer Service,2026-06-09 08:30
+SR-1133,Sales Representative,Priya Sharma,Account Update,High,In Progress,Vendor,2026-06-09 13:50
+INC-1078,Customer,Sarah Wilson,Vendor Issue,Low,In Progress,Vendor,2026-06-09 19:00
+INC-1077,Office Staff,Priya Sharma,Pricing,Medium,Escalated,Vendor,2026-06-10 06:30
+INC-1111,Customer,Noah Thompson,Access,Low,Open,Business Support,2026-06-10 18:30
+INC-1124,Office Staff,Emily Brown,System Error,Medium,Escalated,IT Support,2026-06-10 19:40
+INC-1037,Customer,Michael Smith,Pricing,High,Escalated,Vendor,2026-06-11 01:30
+SR-1109,Sales Representative,Sarah Wilson,Request,Medium,In Progress,Customer Service,2026-06-11 06:35
+INC-1041,Sales Representative,Henry Adams,System Error,High,Escalated,Vendor,2026-06-11 12:35
+INC-1044,Customer,James King,System Error,Low,Open,Customer Service,2026-06-11 20:00
+INC-1050,Customer,Robert Taylor,System Error,Medium,Escalated,Vendor,2026-06-12 00:40
+INC-1136,Customer,Emma Davis,Vendor Issue,Medium,Open,Vendor,2026-06-12 08:40
+INC-1120,Customer,Emma Davis,Pricing,Medium,In Progress,Retail IT Support,2026-06-13 09:40
+INC-1123,Sales Representative,Olivia Martin,Order Issue,Medium,In Progress,Retail IT Support,2026-06-14 10:30
+INC-1015,Sales Representative,Emma Davis,Pricing,Medium,Escalated,Retail IT Support,2026-06-14 12:50
+INC-1089,Customer,Ava Baker,System Error,Medium,In Progress,Retail IT Support,2026-06-14 15:50
+SR-1113,Customer,Sarah Wilson,Access,High,In Progress,Business Support,2026-06-14 15:50
+INC-1012,Office Staff,Aisha Khan,Request,Low,In Progress,Retail IT Support,2026-06-14 17:15
+SR-1131,Office Staff,Jessica Miller,Access,Low,Escalated,IT Support,2026-06-15 15:40
